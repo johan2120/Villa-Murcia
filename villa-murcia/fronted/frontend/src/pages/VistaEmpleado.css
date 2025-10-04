@@ -1,0 +1,415 @@
+.salir-btn {
+  font-family: 'Orbitron', 'Share Tech Mono', 'Roboto Mono', monospace;
+  font-size: 1.1rem;
+  color: #fff;
+  background: linear-gradient(90deg, #ff00cc 0%, #00ffff 100%);
+  border: 2px solid #00fff7;
+  border-radius: 6px;
+  padding: 12px 32px;
+  margin-left: 24px;
+  box-shadow: 0 0 12px #00fff7, 0 0 24px #ff00cc inset;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+.salir-btn:hover {
+  background: linear-gradient(90deg, #00ffff 0%, #ff00cc 100%);
+  color: #23243a;
+  box-shadow: 0 0 24px #ff00cc, 0 0 32px #00fff7 inset;
+}
+/* Cyberpunk Dark Panel & Fondo */
+.vistaempleado-root {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top left, #23243a 0%, #1a223f 60%, #0f1021 100%);
+  padding: 0;
+}
+.vistaempleado-header {
+  margin: 32px auto 0 auto;
+  max-width: 900px;
+  border: 2px solid #00ffb3;
+  border-radius: 8px;
+  background: linear-gradient(120deg, rgba(0,255,179,0.08) 0%, rgba(44,62,80,0.18) 100%);
+  box-shadow: 0 0 32px 0 #00ffb3, 0 0 64px 0 #23243a inset;
+  padding: 32px 32px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.vistaempleado-title {
+  font-family: 'Orbitron', 'Share Tech Mono', 'Roboto Mono', monospace;
+  font-size: 3.2rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #ff00cc 0%, #00ffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: #fff;
+  text-shadow: 0 0 24px #00fff7, 0 0 48px #ff00cc, 0 2px 8px #23243a;
+  margin-bottom: 32px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.vistaempleado-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.vistaempleado-navBtn {
+  font-family: 'Share Tech Mono', 'Roboto Mono', monospace;
+  font-size: 1.2rem;
+  color: #00ffb3;
+  background: transparent;
+  border: 2px solid #00ffb3;
+  border-radius: 4px;
+  padding: 16px 32px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 8px #00ffb3, 0 0 16px #23243a inset;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+.vistaempleado-navBtn.active, .vistaempleado-navBtn:hover {
+  background: rgba(0,255,179,0.12);
+  color: #fff;
+  box-shadow: 0 0 24px #00ffb3, 0 0 32px #23243a inset;
+}
+/* Holographic Table Styles */
+
+.vistaempleado-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: linear-gradient(120deg, #1a223f 0%, #23243a 100%);
+  color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(44,62,80,0.18);
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+.vistaempleado-table thead tr {
+  background: linear-gradient(90deg, #7c4dff 0%, #8f5fe8 100%);
+}
+.vistaempleado-table th {
+  padding: 16px 12px;
+  font-weight: 700;
+  text-align: left;
+  letter-spacing: 1px;
+  font-size: 1.05rem;
+  border-bottom: 2px solid #7c4dff;
+  color: #fff;
+}
+.vistaempleado-table td {
+  padding: 14px 12px;
+  font-size: 1rem;
+  border-bottom: 1px solid #23243a;
+  color: #fff;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.18);
+}
+.vistaempleado-table tbody tr {
+  background: #23243a;
+  transition: background 0.2s;
+}
+.vistaempleado-table tbody tr:hover {
+  background: #2c3e50;
+}
+.vistaempleado-table td {
+  color: #fff;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+}
+.estado-confirmada {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 4px 18px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(67,233,123,0.12);
+}
+.estado-pendiente {
+  background: linear-gradient(90deg, #ffb347 0%, #ffcc33 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 4px 18px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(255,179,71,0.12);
+}
+.vistaempleado-actionBtn {
+  border: none;
+  border-radius: 16px;
+  padding: 6px 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.vistaempleado-actionBtn[style*='#28a745'] {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%) !important;
+  color: #fff !important;
+}
+.vistaempleado-actionBtn[style*='#ffc107'] {
+  background: linear-gradient(90deg, #ffb347 0%, #ffcc33 100%) !important;
+  color: #fff !important;
+}
+.vistaempleado-actionBtn[style*='#dc3545'] {
+  background: linear-gradient(90deg, #ff5858 0%, #f857a6 100%) !important;
+  color: #fff !important;
+}
+.vistaempleado-actionBtn:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(124,77,255,0.18);
+}
+.estado-listo, .estado-en_camino, .estado-entregado {
+  background: linear-gradient(90deg, #7c4dff 0%, #8f5fe8 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 4px 18px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(124,77,255,0.12);
+}
+/* Chat con clientes mejorado */
+.chat-card {
+  max-width: 400px;
+  margin: 40px auto 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  padding: 32px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.chat-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.chat-icon {
+  font-size: 2rem;
+  color: #e65100;
+}
+.vistaempleado-chat-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1565c0;
+  margin: 0;
+}
+.vistaempleado-select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  font-size: 1rem;
+  margin-bottom: 16px;
+  background: #f5f5f5;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(21,101,192,0.04);
+  transition: border-color 0.2s;
+}
+.vistaempleado-select:focus {
+  border-color: #1565c0;
+  outline: none;
+}
+/* Estilos para VistaEmpleado */
+.vistaempleado-root {
+  min-height: 100vh;
+  width: 100vw;
+    background: radial-gradient(ellipse at top left, #23243a 0%, #1a223f 60%, #0f1021 100%);
+  padding-top: 32px;
+  padding-bottom: 32px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.vistaempleado-header {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.vistaempleado-title {
+  color: #e65100;
+}
+.vistaempleado-navBtn {
+  margin-right: 12px;
+  padding: 0.5rem 1.2rem;
+  background: #fff;
+  color: #e65100;
+  border: 1px solid #e65100;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.vistaempleado-navBtn.active {
+  background: #e65100;
+  color: #fff;
+}
+.vistaempleado-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #263238;
+}
+.vistaempleado-section-title {
+  color: #1565c0;
+  font-weight: bold;
+}
+.vistaempleado-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #eaf4fb;
+}
+.vistaempleado-table th {
+  background: #e65100;
+  color: #fff;
+}
+.vistaempleado-table td {
+  border-bottom: 1px solid #b3c6d6;
+}
+.vistaempleado-actionBtn {
+  margin-right: 6px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+}
+.vistaempleado-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.vistaempleado-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #90caf9;
+  min-width: 120px;
+}
+.vistaempleado-form input[type="number"] {
+  min-width: 80px;
+}
+.vistaempleado-form input[type="text"] {
+  min-width: 180px;
+}
+.vistaempleado-form button {
+  background: #e65100;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.vistaempleado-productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 20px;
+}
+.vistaempleado-pedidos-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 20px;
+}
+.vistaempleado-chat-section {
+  margin-top: 32px;
+}
+.vistaempleado-chat-title {
+  color: #1565c0;
+  font-weight: bold;
+}
+.vistaempleado-select {
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #90caf9;
+}
+/* Estados de pedido */
+.estado-pendiente {
+  background: #fff3cd;
+  color: #856404;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.estado-confirmar {
+  background: #bbdefb;
+  color: #0d47a1;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.estado-preparar {
+  background: #ffe082;
+  color: #ff6f00;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.estado-listo {
+  background: #c8e6c9;
+  color: #1b5e20;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.estado-en_camino {
+  background: #d1c4e9;
+  color: #4a148c;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.estado-entregado {
+  background: #d4edda;
+  color: #155724;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+/* Dashboard resumen visual */
+.dashboard-summary {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin: 32px 0 24px 0;
+}
+.dashboard-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(44,62,80,0.08);
+  padding: 24px 32px;
+  min-width: 120px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dashboard-card-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #e65100;
+  margin-bottom: 8px;
+}
+.dashboard-card-label {
+  font-size: 1.1rem;
+  color: #263238;
+  font-weight: 500;
+}
+@media (max-width: 900px) {
+  .dashboard-summary {
+    gap: 1rem;
+  }
+  .dashboard-card {
+    padding: 16px 10px;
+    min-width: 80px;
+  }
+  .dashboard-card-number {
+    font-size: 1.5rem;
+  }
+}

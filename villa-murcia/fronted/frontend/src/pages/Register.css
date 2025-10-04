@@ -1,0 +1,113 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #7f7fd5 0%, #86a8e7 50%, #e0c3fc 100%);
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+}
+
+.register-box {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  padding: 2.5rem 2rem 2rem 2rem;
+  width: 100%;
+  max-width: 430px;
+}
+
+.register-box h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(31,38,135,0.18);
+}
+
+.register-box input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.08);
+  outline: none;
+  transition: box-shadow 0.3s, border 0.3s;
+  font-family: inherit;
+}
+
+.register-box input:focus {
+  box-shadow: 0 0 8px #fff, 0 2px 8px rgba(232, 93, 4, 0.18);
+  background: rgba(255,255,255,0.35);
+}
+
+.register-button {
+  background: linear-gradient(90deg, #ff9800 0%, #ffc107 100%);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 0;
+  width: 100%;
+  margin-top: 16px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.register-button:hover {
+  background: linear-gradient(90deg, #ffc107 0%, #ff9800 100%);
+}
+
+.register-box button {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(90deg, #ff8008 0%, #ffc837 100%);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(232, 93, 4, 0.18);
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.register-box button:hover {
+  background: linear-gradient(90deg, #ff8008 0%, #e85d04 100%);
+  box-shadow: 0 4px 16px rgba(232, 93, 4, 0.28);
+}
+
+.mensaje {
+  text-align: center;
+  color: #dc2626;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.link {
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 1rem;
+}
+.link a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.link a:hover {
+  color: #ff8008;
+  text-decoration: underline;
+}

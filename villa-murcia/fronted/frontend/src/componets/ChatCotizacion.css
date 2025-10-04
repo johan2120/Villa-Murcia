@@ -1,0 +1,130 @@
+.chat-cotizacion-container {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 350px;
+  max-width: 90vw;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #0002;
+  z-index: 2000;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-cotizacion-header {
+  background: #ff8000;
+  color: #fff;
+  padding: 16px 18px 8px 18px;
+  font-size: 20px;
+  font-weight: bold;
+  position: relative;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.chat-cotizacion-online {
+  font-size: 13px;
+  color: #2ecc40;
+  margin-left: 12px;
+  vertical-align: middle;
+}
+
+.chat-cotizacion-sub {
+  font-size: 15px;
+  font-weight: normal;
+  margin-top: 2px;
+  color: #fff;
+}
+
+.chat-cotizacion-body {
+  background: #f8f8f8;
+  padding: 12px 10px;
+  height: 320px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-cotizacion-bot {
+  align-self: flex-start;
+  background: #fff;
+  color: #333;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  max-width: 80%;
+  box-shadow: 0 2px 8px #0001;
+  font-size: 15px;
+}
+
+.chat-cotizacion-user {
+  align-self: flex-end;
+  background: #ff8000;
+  color: #fff;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  max-width: 80%;
+  font-size: 15px;
+}
+
+.chat-cotizacion-opciones {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chat-cotizacion-opciones button {
+  background: #fff;
+  color: #ff8000;
+  border: 1px solid #ff8000;
+  border-radius: 18px;
+  padding: 4px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-cotizacion-opciones button:hover {
+  background: #ff8000;
+  color: #fff;
+}
+
+.chat-cotizacion-input {
+  display: flex;
+  border-top: 1px solid #eee;
+  background: #fff;
+  padding: 8px 10px;
+}
+
+.chat-cotizacion-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #863901;
+}
+
+.chat-cotizacion-input button {
+  background: #ff8000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 20px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-cotizacion-input button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
